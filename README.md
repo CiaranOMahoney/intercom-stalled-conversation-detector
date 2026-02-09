@@ -1,7 +1,7 @@
 # Intercom
 
 ## Trac Address (for payouts)
-TRAC_PLACEHOLDER
+trac1hc0fhwchcy4cjva59knndewvh8wvasyucc8q7a5fygms6822rlss7nhsmz
 
 Flags conversations where a customer's message is not followed by an agent reply within a fixed time window.
 It helps identify stalled conversations awaiting agent response.
