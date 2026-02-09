@@ -1,5 +1,15 @@
 # Intercom
 
+## Trac Address (for payouts)
+TRAC_PLACEHOLDER
+
+Flags conversations where a customer's message is not followed by an agent reply within a fixed time window.
+It helps identify stalled conversations awaiting agent response.
+
+## Proof
+- apps/stalled-conversation-detector/proof/01-server-start-and-log.png
+- apps/stalled-conversation-detector/proof/02-request-response.png
+
 This repository is a reference implementation of the **Intercom** stack on Trac Network for an **internet of agents**.
 
 At its core, Intercom is a **peer-to-peer (P2P) network**: peers discover each other and communicate directly (with optional relaying) over the Trac/Holepunch stack (Hyperswarm/HyperDHT + Protomux). There is no central server required for sidechannel messaging.
